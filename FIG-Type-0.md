@@ -22,3 +22,11 @@ Extensions 1 to 4, 8 and 14 (see also clause 6 in etsi).
 
 ***
 ##Field Structure
+###Extension 1
+###Extension 2
+###Extension 3
+###Extension 4
+###Extension 5
+###Extension 6
+###Extension 7
+###Extension 8
