@@ -2,7 +2,7 @@
 ##Type 0 Data Field
 ![Type 0](https://i.imgur.com/hG9JM6V.png)
 
-See more information in [Type 0](google.com)
+See more information in [Type 0](https://github.com/mattpascoe135/dab/wiki/FIG-Type-0)
 
 
 ##Type 1 Data Field
