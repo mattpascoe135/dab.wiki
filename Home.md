@@ -4,4 +4,4 @@ Specifications obtained from [ETSI EN 300 401](http://www.etsi.org/deliver/etsi_
 
 Additional information gathered from [ETSI TS 101 756](http://www.etsi.org/deliver/etsi_ts/101700_101799/101756/01.06.01_60/ts_101756v010601p.pdf)
 
-Information was looked into for [Transmission Mode I](www.google.com)
+Information was looked into for [Transmission Mode I](https://github.com/mattpascoe135/dab/wiki/Transmission-Mode-I)
