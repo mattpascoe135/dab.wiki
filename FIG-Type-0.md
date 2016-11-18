@@ -37,11 +37,11 @@ parameters set to particular values.
 
    `1: reserved for future use.`
 
-   The C/N flag applies to situation (b) for Extensions 6, 9, 11, 18, 21, 22, 24, 25, and 27 (see clauses 8.1.15, 8.1.3.2,
+The C/N flag applies to situation (b) for Extensions 6, 9, 11, 18, 21, 22, 24, 25, and 27 (see clauses 8.1.15, 8.1.3.2,
 8.1.16.1, 8.1.6.1, 8.1.8, 8.1.9, 8.1.10.2, 8.1.10.5.1 and 8.1.11.2.1, respectively). The database key and CEI are defined
 individually for each Extension.
 
-   For those Extensions which do not use this flag, the bit b7 shall be reserved for future use of the type 0 field. This
+For those Extensions which do not use this flag, the bit b7 shall be reserved for future use of the type 0 field. This
 Reserved for future use (Rfu) bit shall be set to "0" for the currently specified extension field and type 0 field. 
 
 ###Other Ensemble (OE) 
@@ -59,6 +59,24 @@ AM services (see clauses 8.1.11.1, 8.1.8 and 8.1.19.1).
 
    For those Extensions which do not use this flag, the bit b6 shall be reserved for future use of the type 0 field. This Rfu bit shall be set to "0" for the currently specified Extension field and type 0 field.
 
+###P/D
+This 1-bit flag shall indicate whether the Service Identifiers (SIds) are in the 16-bit or 32-bit format, as follows:
+
+ `0: 16-bit SId, used for programme services`
+
+ `1: 32-bit SId, used for data services.`
+
+The P/D flag is used for Extensions 2, 6, 8, 9, 13 and 24 (see clauses 6.3.1, 8.1.15, 6.3.6, 8.1.3.2, 8.1.20 and 8.1.10.2,
+respectively). When the P/D flag is not used, the Service Identifier (SId) takes the 16-bit format.
+
+For those Extensions which do not use this flag, the bit b5 shall be reserved for future use of the type 0 field. This Rfu
+bit shall be set to "0" for the currently specified extension field and type 0 field.
+
+`NOTE: 16-bit and 32-bit Service Identifiers may not be mixed in the same type 0 field. `
+
+###Extension
+This 5-bit field, expressed as an unsigned binary number, identifies one of 32 interpretations of the FIG type
+0 field (see clauses 6.2, 6.3, 6.4 and 8.1). Those extensions, which are not defined, are reserved for future use. 
 
 ***
 ##Field Structure
