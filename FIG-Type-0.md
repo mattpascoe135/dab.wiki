@@ -12,9 +12,36 @@ This 1-bit flag shall indicate one of two situations, as follows:
 * a). the type 0 field applies to the current or the next version of the multiplex configuration, as follows:
 
    `0: current configuration;`
+
    `1: next configuration.`
-The C/N flag applies to situation (a) for the Extensions associated with multiplex configuration features: these are
+
+   The C/N flag applies to situation (a) for the Extensions associated with multiplex configuration features: these are
 Extensions 1 to 4, 8 and 14 (see also clause 6 in etsi). 
+
+* b). the type 0 field carries information for a database. The database may be large and require more than one FIG
+to transport. The C/N flag indicates the Service Information Version (SIV). Certain Extensions divide the
+database into smaller portions each addressed by use of a database key. When the database is defined, the C/N
+flag is used to indicate the first FIG carrying data for the database or subsequent FIGs. Any change to the
+contents of the database is signalled by sending a Change Event Indication (CEI) which is a FIG with certain
+parameters set to particular values.
+
+When the database is being defined, the C/N flag is used as follows:
+
+'0: start of database'
+
+'1: continuation of database.'
+
+When a change to the database needs to be signalled, using the CEI, the C/N flag is used as follows:
+
+'0: change event'
+
+'1: reserved for future use.'
+
+The C/N flag applies to situation (b) for Extensions 6, 9, 11, 18, 21, 22, 24, 25, and 27 (see clauses 8.1.15, 8.1.3.2,
+8.1.16.1, 8.1.6.1, 8.1.8, 8.1.9, 8.1.10.2, 8.1.10.5.1 and 8.1.11.2.1, respectively). The database key and CEI are defined
+individually for each Extension.
+For those Extensions which do not use this flag, the bit b7 shall be reserved for future use of the type 0 field. This
+Reserved for future use (Rfu) bit shall be set to "0" for the currently specified extension field and type 0 field. 
 
 
 
