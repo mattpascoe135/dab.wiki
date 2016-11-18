@@ -27,15 +27,15 @@ parameters set to particular values.
 
    When the database is being defined, the C/N flag is used as follows:
 
-   '0: start of database'
+   `0: start of database`
 
-   '1: continuation of database.'
+   `1: continuation of database.`
 
    When a change to the database needs to be signalled, using the CEI, the C/N flag is used as follows:
 
-   '0: change event'
+   `0: change event`
 
-   '1: reserved for future use.'
+   `1: reserved for future use.`
 
    The C/N flag applies to situation (b) for Extensions 6, 9, 11, 18, 21, 22, 24, 25, and 27 (see clauses 8.1.15, 8.1.3.2,
 8.1.16.1, 8.1.6.1, 8.1.8, 8.1.9, 8.1.10.2, 8.1.10.5.1 and 8.1.11.2.1, respectively). The database key and CEI are defined
@@ -48,9 +48,9 @@ Reserved for future use (Rfu) bit shall be set to "0" for the currently specifie
 This 1-bit flag shall indicate whether the information is related to this or another ensemble, as
 follows:
 
-   '0: this ensemble'
+   `0: this ensemble`
 
-   '1: other ensemble (or FM or AM or DRM service).'
+   `1: other ensemble (or FM or AM or DRM service).`
 
    The OE flag is used to indicate "other ensembles" for Extensions 6, 13, 16, 17, 21, and 24 (see clauses 8.1.15, 8.1.20,
 8.1.4, 8.1.5.1, 8.1.8 and 8.1.10.2, respectively). For Extensions 16 and 17 it may also indicate FM, AM or DRM
