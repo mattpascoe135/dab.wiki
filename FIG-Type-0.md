@@ -9,7 +9,7 @@ date and other basic Service Information. The structure of the FIG type 0 data f
 ###Current/Next (C/N) 
 This 1-bit flag shall indicate one of two situations, as follows:
 
-a). the type 0 field applies to the current or the next version of the multiplex configuration, as follows:
+* a). the type 0 field applies to the current or the next version of the multiplex configuration, as follows:
 
    `0: current configuration;`
 
