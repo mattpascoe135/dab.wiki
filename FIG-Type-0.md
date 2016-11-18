@@ -80,11 +80,26 @@ This 5-bit field, expressed as an unsigned binary number, identifies one of 32 i
 
 ***
 ##Field Structure
+###Extension 0
+Link to info about [Extension 0](google.com)
+
 ###Extension 1
+Link to info about [Extension 1](google.com)
+
 ###Extension 2
+Link to info about [Extension 1](google.com)
+
 ###Extension 3
+Link to info about [Extension 1](google.com)
+
 ###Extension 4
+Link to info about [Extension 1](google.com)
+
 ###Extension 5
+Link to info about [Extension 1](google.com)
+
 ###Extension 6
+Link to info about [Extension 1](google.com)
+
 ###Extension 7
 ###Extension 8
