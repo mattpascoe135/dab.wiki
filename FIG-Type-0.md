@@ -12,9 +12,7 @@ This 1-bit flag shall indicate one of two situations, as follows:
 * a). the type 0 field applies to the current or the next version of the multiplex configuration, as follows:
 
    `0: current configuration;`
-
    `1: next configuration.`
-
 The C/N flag applies to situation (a) for the Extensions associated with multiplex configuration features: these are
 Extensions 1 to 4, 8 and 14 (see also clause 6 in etsi). 
 
