@@ -1,0 +1,1 @@
+All Information is gathered from the ETSI EN 300 401 specification data sheet which has been used to develop the associated MATLAB code
