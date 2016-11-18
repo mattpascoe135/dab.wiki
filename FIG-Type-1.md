@@ -4,7 +4,15 @@
 
 ***
 ##Header Structure
-###Current/Next (C/N) 
+###Charset
+
+
+
+###OE
+
+
+
+###Extension
 
 
 
