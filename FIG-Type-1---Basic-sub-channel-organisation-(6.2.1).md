@@ -5,7 +5,7 @@ Two forms of signalling the sub-channel size and error protection are used. The 
 
 UEP profiles are designed for audio at bit-rates indicated in table 6, but the use of UEP profiles for other applications is not excluded. EEP profiles may be used for audio as well as for data (see also clauses 11.3.1 and 11.3.2). In particular, UEP profiles are not defined for audio bit-rates 8 kbit/s, 16 kbit/s, 24 kbit/s, 40 kbit/s and 144 kbit/s. For these audio bit-rates, EEP profiles should be used. 
 
-![Type 1](https://i.imgur.com/MEN54uD.png)
+![Type 1](https://i.imgur.com/kbCcSZz.png)
 
 ***
 ##Header Structure
