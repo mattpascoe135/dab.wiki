@@ -11,7 +11,6 @@ OE: this 1-bit flag shall indicate whether the information is related to this or
 
     `0: this ensemble`
 
-
     `1: other ensemble (or FM or AM services).`
 
 The OE flag is used to indicate "other ensembles" for Extensions 0, 1, 4 and 5 (see clauses 8.1.13 and 8.1.14). For
@@ -81,7 +80,6 @@ P/D: this 1-bit flag shall indicate whether the Service Identifier (SId) field i
 
     `0: 16-bit SId, used for Programme services`
 
-
     `1: 32-bit SId, used for Data services.`
 
 Rfa: this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined.
@@ -110,7 +108,6 @@ The following definitions apply:
 P/D: this 1-bit flag shall indicate whether the Service Identifier (SId) field is used for Programme services or Data services, as follows:
 
    `0: 16-bit SId, used for Programme services`
-
 
    `1: 32-bit SId, used for Data services.`
 
