@@ -12,7 +12,8 @@ this 3-bit field shall indicate the type of data contained in the FIG data field
 ###Length: 
 this 5-bit field shall represent the length in bytes of the FIG data field and is expressed as an unsigned binary number (MSb first) in the range 1 to 29. Values 0, 30 and 31 shall be reserved for future use of the FIG data field except for 31 ("11111") when used with FIG type 7 ("111") which is used for the end marker.
 
-##FIG data field: this field is described in clauses 5.2.2.1 to 5.2.2.4, 6.2 to 6.4 and clause 8.
+##FIG data field: 
+this field is described in clauses 5.2.2.1 to 5.2.2.4, 6.2 to 6.4 and clause 8.
 
 Generally, FIGs may be arranged in any order except where special operational requirements dictate otherwise. FIGs shall not be split between FIBs. FIG types 0, 1, 2, 5 and 6 are defined in clauses 5.2.2.1 to 5.2.2.4. 
 
