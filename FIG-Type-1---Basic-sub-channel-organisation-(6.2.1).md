@@ -1,7 +1,44 @@
 #Type 1
+The FIG type 1 is used to signal labels for display. The structure of the FIG type 1 data field is shown in figure 5. 
+
+![FIG type 1](The FIG type 1 is used to signal labels for display. The structure of the FIG type 1 data field is shown in figure 5. )
+
+The following definitions apply:
+
+Charset: this 4-bit field shall identify a character set to qualify the character information contained in the FIG type 1 field. The interpretation of this field shall be as defined in [http://www.etsi.org/deliver/etsi_ts/101700_101799/101756/01.06.01_60/ts_101756v010601p.pdf](TS 101 756) [16], table 1.
+
+OE: this 1-bit flag shall indicate whether the information is related to this or another ensemble, as follows:
+
+    `0: this ensemble`
 
 
+    `1: other ensemble (or FM or AM services).`
 
+The OE flag is used to indicate "other ensembles" for Extensions 0, 1, 4 and 5 (see clauses 8.1.13 and 8.1.14). For
+Extension 1 it may also indicate an FM or an AM service (see clause 8.1.14.1).
+
+For those extensions which do not use this flag, the bit b3 shall be reserved for future use. The Rfu bit is set to "0" for the currently specified extension field and FIG type 1 field.
+
+Extension: this 3-bit field, expressed as an unsigned binary number, shall identify one of 8 interpretations of the
+FIG type 1 field (see clause 8.1). Those extensions, which are not defined, are reserved for future use.
+
+Identifier field: this field is defined individually for each extension of the FIG type 1 field (see clause 8.1).
+
+Character field: this 16-byte field shall define the label. It shall be coded as a string of up to 16 characters, which are chosen from the character set signalled by the Charset field in the first byte of the FIG type 1 data field. The characters are coded from byte 15 to byte 0. The first character starts at byte 15.
+
+Character flag field: this 16-bit flag field shall indicate which of the characters of the character field are to be
+displayed in an abbreviated form of the label, as follows:
+
+    `b_i : (i = 0, ... ,15)'
+
+    `0: not to be displayed in abbreviated label`
+
+    `1: to be displayed in abbreviated label.`
+
+    `NOTE: Not more than 8 of the b_i may be set to "1".`
+
+If the character field contains less than 16 characters, the unused bits in the character flag field (having no
+corresponding character) shall be set to zero. 
 
 
 #Extension Numbers
