@@ -1,7 +1,7 @@
 #Type 1
 The FIG type 1 is used to signal labels for display. The structure of the FIG type 1 data field is shown in figure 5. 
 
-![FIG type 1](The FIG type 1 is used to signal labels for display. The structure of the FIG type 1 data field is shown in figure 5. )
+![FIG type 1](https://i.imgur.com/rLotw8q.png)
 
 The following definitions apply:
 
