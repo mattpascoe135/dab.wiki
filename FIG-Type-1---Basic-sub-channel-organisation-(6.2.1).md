@@ -21,6 +21,38 @@ The Programme service label feature is encoded in Extension 1 of the FIG type 1 
 Service Identifier (SId): this 16-bit field shall identify the service (see clause 6.3.1). 
 
 
+##Extension 3
+The region label feature is encoded in extension 3 of FIG type 1 (FIG 1/3) and FIG type 2 (FIG 2/3). Figure 67 shows the structure of the Identifier field for the region label which is part of the Type 1 field (see also figure 5) or part of the Type 2 field (see also figure 6). 
+
+![Ext. 3](https://i.imgur.com/9Ig50vJ.png)
+
+The following definitions apply:
+
+Rfa: this 2-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined.
+
+RegionId Lower part: this 6-bit field shall indicate the lower part of the Region Identifier (see clause 8.1.16.1). The RegionId Upper part is assumed to be "00000". 
+
+
+##Extension 4 - Service component label
+The Service component label feature is encoded in Extension 4 of FIG type 1 (FIG 1/4) and FIG type 2 (FIG 2/4). Figure 63 shows the structure of the Identifier field for the service component label which is part of the Type 1 field (see also figure 5) or part of the Type 2 field (see also figure 6). 
+
+![Ext. 4](https://i.imgur.com/Ev4RZSE.png)
+
+The following definitions apply:
+
+P/D: this 1-bit flag shall indicate whether the Service Identifier (SId) field is used for Programme services or Data services, as follows:
+
+    `0: 16-bit SId, used for Programme services`
+
+    `1: 32-bit SId, used for Data services.`
+
+Rfa: this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined.
+
+SCIdS (Service Components Identifier within the Service): this 4-bit field shall identify the service component within the service. The combination of the SId and the SCIdS provides a service component identifier which is valid globally.
+
+Service Identifier (SId): this 16-bit or 32-bit field shall identify the service. The length of the SId shall be signalled by the P/D flag, see clause 5.2.2.1. 
+
+
 ##Extension 5 - Data service label
 The Data service label feature is encoded in Extension 5 of the FIG type 1 (FIG 1/5) and FIG type 2 (FIG 2/5). Figure 62 shows the structure of the Identifier field for the service label which is part of the Type 1 field (see also figure 5) or part of the Type 2 field (see also figure 6). The OE flag (see clause 5.2.2.2) shall be set to "0" for the services carried in the current ensemble and set to "1" for services carried in other ensembles. 
 
