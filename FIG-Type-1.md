@@ -6,7 +6,7 @@ The FIG type 1 is used to signal labels for display. The structure of the FIG ty
 The following definitions apply:
 
 ###Charset: 
-this 4-bit field shall identify a character set to qualify the character information contained in the FIG type 1 field. The interpretation of this field shall be as defined in [http://www.etsi.org/deliver/etsi_ts/101700_101799/101756/01.06.01_60/ts_101756v010601p.pdf](TS 101 756) [16], table 1.
+this 4-bit field shall identify a character set to qualify the character information contained in the FIG type 1 field. The interpretation of this field shall be as defined in [TS 101 756](http://www.etsi.org/deliver/etsi_ts/101700_101799/101756/01.06.01_60/ts_101756v010601p.pdf) [16], table 1.
 
 ###OE: 
 this 1-bit flag shall indicate whether the information is related to this or another ensemble, as follows:
