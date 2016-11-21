@@ -45,7 +45,7 @@ displayed in an abbreviated form of the label, as follows:
 If the character field contains less than 16 characters, the unused bits in the character flag field (having no
 corresponding character) shall be set to zero. 
 
-
+***
 #Extension Numbers
 ##Extension 0 - Ensemble label
 The ensemble label feature is used to identify the ensemble in a textual format. The feature is encoded in Extension 0 of the FIG type 1 (FIG 1/0) and FIG type 2 (FIG 2/0). Figure 60 shows the structure of the Identifier field for the ensemble label which is part of the Type 1 field (see also figure 5) or part of the Type 2 field (see also figure 6). The OE flag see clause 5.2.2.2) shall be set to "0" for the current ensemble and to "1" for other ensembles.
