@@ -44,6 +44,7 @@ P/D: this 1-bit flag shall indicate whether the Service Identifier (SId) field i
 
     `0: 16-bit SId, used for Programme services`
 
+
     `1: 32-bit SId, used for Data services.`
 
 Rfa: this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined.
@@ -59,3 +60,31 @@ The Data service label feature is encoded in Extension 5 of the FIG type 1 (FIG 
 ![Ext. 5](https://i.imgur.com/ol4Dzhb.png)
 
 Service Identifier (SId): this 32-bit field shall identify the service (see clause 6.3.1). 
+
+
+
+##Extension 6 - X-PAD user application label
+The X-PAD User application label feature is encoded in Extension 6 of FIG type 1 (FIG 1/6) and FIG type 2 (FIG 2/6). Figure 64 shows the structure of the Identifier field for the X-PAD user application label which is part of the Type 1 field (see also figure 5) or part of the Type 2 field (see also figure 6). 
+
+![Ext. 6](https://i.imgur.com/EooJLLD.png)
+
+The following definitions apply:
+
+P/D: this 1-bit flag shall indicate whether the Service Identifier (SId) field is used for Programme services or Data services, as follows:
+
+   `0: 16-bit SId, used for Programme services`
+
+
+   `1: 32-bit SId, used for Data services.`
+
+Rfa: this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined.
+
+SCIdS (Service Components Identifier within the Service): this 4-bit field shall identify the service component within the service. The combination of the SId and the SCIdS provides a service component identifier which is valid globally. 
+
+Service Identifier (SId): this 16-bit or 32-bit field shall identify the service. The length of the SId shall be signalled by the P/D flag, see clause 5.2.2.1.
+
+Rfa: this 2-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined.
+
+Rfu: this 1-bit field shall be reserved for future use of the associated X-PAD application type. The Rfu bits shall be set to zero for the currently specified definition of this associated field.
+
+X-PAD Application Type: this 5-bit field shall specify the application type (see clause 7.4.3). 
