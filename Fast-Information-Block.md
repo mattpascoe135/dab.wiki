@@ -12,13 +12,20 @@ the FIB data field shall be organized in bytes allocated to useful data, an end 
 * there is no useful data. In this case, the FIB data field shall begin with an end marker and the rest of the FIB data field contains padding bytes.
 
 The FIB data field is described as follows:
-* ###Useful data field: this contains one or more Fast Information Groups (FIGs) (see clause 5.2.2).
-* End marker: is a special FIG and shall have a FIG header field (111 11111) and no FIG data field.
-* Padding: this field shall contain the bytes required to complete the FIB data field. The padding byte field shall
-contain all zeroes.
-• CRC: a 16-bit Cyclic Redundancy Check word is calculated on the FIB data field and shall be generated
-according to the procedure defined in annex E. The generation shall be based on the polynomial
-Gx x x x ( ) = + ++ 16 12 5 1 (ITU-T Recommendation X.25 [6]).
+###Useful data field: 
+this contains one or more Fast Information Groups (FIGs) (see clause 5.2.2).
+
+###End marker: 
+is a special FIG and shall have a FIG header field (111 11111) and no FIG data field.
+
+###Padding: 
+this field shall contain the bytes required to complete the FIB data field. The padding byte field shall contain all zeroes.
+
+###CRC: 
+a 16-bit Cyclic Redundancy Check word is calculated on the FIB data field and shall be generated according to the procedure defined in annex E. The generation shall be based on the polynomial
+
+    `G(x) = x^16 + x^12 + x^5 + 1`
+
 At the beginning of each CRC word calculation, all shift register stage contents shall be initialized to "1". The CRC
 word shall be complemented (1's complement) prior to transmission. 
 
