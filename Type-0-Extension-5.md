@@ -17,9 +17,9 @@ this 1-bit flag shall indicate whether the service component identifier takes th
 ###Short form:
 * MSC/FIC flag: this 1-bit flag shall indicate whether the component is carried in the MSC in Stream mode or in the FIC, and whether the subsequent field contains the SubChId or the FIDCId (see clause 6.3.1), as follows:
 
-    0: MSC in Stream mode and SubChId identifies the sub-channel; 
+    `0: MSC in Stream mode and SubChId identifies the sub-channel; `
 
-    1: FIC and FIDCId identifies the component.
+    `1: FIC and FIDCId identifies the component.`
 
 * SubChId (Sub-channel Identifier): this 6-bit field shall identify the sub-channel in which the service component is carried;
 
