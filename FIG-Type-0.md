@@ -83,7 +83,7 @@ This 5-bit field, expressed as an unsigned binary number, identifies one of 32 i
 ###Extension 0
 ![ext. 0](https://i.imgur.com/j8cAGBk.png)
 
-Link to info about [Extension 0](google.com)
+Link to info about [Extension 0](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-0)
 
 
 ###Extension 1
