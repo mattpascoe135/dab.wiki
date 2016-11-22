@@ -81,25 +81,101 @@ This 5-bit field, expressed as an unsigned binary number, identifies one of 32 i
 ***
 ##Field Structure
 ###Extension 0
+![ext. 0](https://i.imgur.com/j8cAGBk.png)
+
 Link to info about [Extension 0](google.com)
 
+
 ###Extension 1
+![ext 1](https://i.imgur.com/HlvaOoj.png)
+
 Link to info about [Extension 1](google.com)
 
 ###Extension 2
+![ext 2](https://i.imgur.com/ULXXuDp.png)
+
 Link to info about [Extension 1](google.com)
 
 ###Extension 3
+![ext 3](https://i.imgur.com/GZFOCjn.png)
+
 Link to info about [Extension 1](google.com)
 
 ###Extension 4
+![ext 4](https://i.imgur.com/tYSi1wL.png)
+
 Link to info about [Extension 1](google.com)
 
 ###Extension 5
+![ext 5](https://i.imgur.com/3mf8XPG.png)
+
 Link to info about [Extension 1](google.com)
 
 ###Extension 6
+![ext 6](https://i.imgur.com/wrhIRCs.png)
+
 Link to info about [Extension 1](google.com)
 
 ###Extension 7
+
+
 ###Extension 8
+![ext 8](https://i.imgur.com/8tIHko8.png)
+
+Link to info about [Extension 8](google.com)
+
+
+###Extension 9
+![ext 9](https://i.imgur.com/AilbbnD.png)
+
+Link to info about [Extension 9](google.com)
+
+
+###Extension 10
+![ext 10](https://i.imgur.com/nGJpYHA.png)
+
+Link to info about [Extension 10](google.com)
+
+
+###Extension 11
+![ext 11](https://i.imgur.com/458MAa4.png)
+
+Link to info about [Extension 11](google.com)
+
+
+###Extension 12
+
+
+###Extension 13
+Check out the ETSI EN specification, it uses X-PAD data group information, look at page 88.
+
+
+###Extension 14
+![ext 14](https://i.imgur.com/IJYrhqK.png)
+
+Link to info about [Extension 14](google.com)
+
+###Extension 15
+
+###Extension 16
+![ext 16](https://i.imgur.com/yL6uV2U.png)
+
+Link to info about [Extension 16](google.com)
+
+
+###Extension 9
+![ext 8](https://i.imgur.com/8tIHko8.png)
+
+Link to info about [Extension 9](google.com)
+
+
+###Extension 9
+![ext 8](https://i.imgur.com/8tIHko8.png)
+
+Link to info about [Extension 9](google.com)
+
+
+###Extension 9
+![ext 8](https://i.imgur.com/8tIHko8.png)
+
+Link to info about [Extension 9](google.com)
