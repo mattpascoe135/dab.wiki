@@ -30,5 +30,7 @@ this 1-bit flag shall indicate whether the service component identifier takes th
 
 ###Long form:
 * Rfa: this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined;
+
 * SCId: this 12-bit field shall identify the service component (see clause 6.3.1);
+
 * Language: see above. 
