@@ -10,9 +10,9 @@ this 1-bit field shall be reserved for future additions. The bit shall be set to
 ###M/F: 
 this 1-bit flag shall indicate whether the service component is carried in the MSC or in the FIC and whether the component is identified using the SubChId or the FIDCId, as follows:
 
-    `0: MSC and SubChId;`
+    0: MSC and SubChId;
 
-    `1: FIC and FIDCId.`
+    1: FIC and FIDCId.
 
 ###SubChId (Sub-channel Identifier): 
 see clause 6.3.1.
