@@ -163,19 +163,78 @@ Link to info about [Extension 14](google.com)
 Link to info about [Extension 16](google.com)
 
 
-###Extension 9
-![ext 8](https://i.imgur.com/8tIHko8.png)
+###Extension 17
+![ext 17](https://i.imgur.com/Mq6Boup.png)
+
+Link to info about [Extension 17](google.com)
+
+
+###Extension 18
+![ext 18](https://i.imgur.com/HVhZysi.png)
 
 Link to info about [Extension 9](google.com)
 
 
-###Extension 9
-![ext 8](https://i.imgur.com/8tIHko8.png)
+###Extension 19
+![ext 19](https://i.imgur.com/S9ntWSs.png)
 
-Link to info about [Extension 9](google.com)
+Link to info about [Extension 19](google.com)
 
 
-###Extension 9
-![ext 8](https://i.imgur.com/8tIHko8.png)
+###Extension 20
 
-Link to info about [Extension 9](google.com)
+###Extension 21
+![ext 21](https://i.imgur.com/OURX0GF.png)
+
+Link to info about [Extension 21](google.com)
+
+
+###Extension 22
+![ext 22](https://i.imgur.com/45KVddQ.png)
+
+Link to info about [Extension 22](google.com)
+
+
+###Extension 23
+
+###Extension 24
+![ext 24](https://i.imgur.com/tuS8nSA.png)
+
+Link to info about [Extension 24](google.com)
+
+
+###Extension 25
+![ext 25](https://i.imgur.com/9PJ0ueg.png)
+
+Link to info about [Extension 25](google.com)
+
+
+###Extension 26
+![ext 26](https://i.imgur.com/oMOWrg5.png)
+
+Link to info about [Extension 26](google.com)
+
+
+###Extension 27
+![ext 27](https://i.imgur.com/rvpcbkY.png)
+
+Link to info about [Extension 27](google.com)
+
+
+
+###Extension 28
+![ext 28](https://i.imgur.com/7nKsssx.png)
+
+Link to info about [Extension 28](google.com)
+
+
+###Extension 29
+
+###Extension 30
+
+
+###Extension 31
+![ext 31](https://i.imgur.com/qnPn8M2.png)
+
+Link to info about [Extension 31](google.com)
+
