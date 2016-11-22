@@ -42,7 +42,8 @@ this 1-bit flag shall indicate whether the component is carried in the MSC in st
 ###SubChId (Sub-channel Identifier): 
 this 6-bit field shall identify the sub-channel in which the service component is carried;
 
-###FIDCId (Fast Information Data Channel Identifier): this 6-bit flag shall identify the service component carried in the FIDC (see clause 6.3.1);
+###FIDCId (Fast Information Data Channel Identifier): 
+this 6-bit flag shall identify the service component carried in the FIDC (see clause 6.3.1);
 
 
 ##Long form:
