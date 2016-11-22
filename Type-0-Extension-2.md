@@ -1,5 +1,6 @@
-
-
+#Extension 2 - Basic service and service component definition
+The Extension 2 of FIG type 0 (FIG 0/2) defines the basic service organization. All the service descriptions applying to
+a service shall be contained within one field (service k) carried in a single FIG. Figure 24 shows the structure. 
 
 ![Ext. 2](https://i.imgur.com/6LqI1aY.png)
 
