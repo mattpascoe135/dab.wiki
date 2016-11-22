@@ -13,16 +13,16 @@ this 3-bit field shall be reserved for future additions. The bits shall be set t
 ###CAOrg flag: 
 this 1-bit flag shall indicate whether the Conditional Access Organization (CAOrg) field is present, or not, as follows:
  
-    `0: CAOrg field absent;`
+    0: CAOrg field absent;
 
-    `1: CAOrg field present.`
+    1: CAOrg field present.
 
 ###DG flag: 
 this 1-bit flag shall indicate whether data groups are used to transport the service component as follows:
 
-    `0: data groups are used to transport the service component;`
+    0: data groups are used to transport the service component;
 
-    `1: data groups are not used to transport the service component.`
+    1: data groups are not used to transport the service component.
 
 ###Rfu: 
 this 1-bit field shall be reserved for future use of the DSCTy field. The Rfu bit shall be set to zero for the currently specified definition of this field.
