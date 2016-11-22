@@ -49,15 +49,15 @@ this 1-bit field shall be reserved for future use of the Id list qualifier, the 
 ###IdLQ (Identifier List Qualifier): 
 this 2-bit field shall indicate how the identifiers, contained in the Id list, are qualified, as follows:
 
-    `b6 - b5`
+    b6 - b5
 
-    `0 0 : each Id represents a DAB SId (see clause 6.3.1);`
+    0 0 : each Id represents a DAB SId (see clause 6.3.1);
 
-    `0 1 : each Id represents an RDS PI-code (see EN 62106 [5]);`
+    0 1 : each Id represents an RDS PI-code (see EN 62106 [5]);
 
-    `1 0 : each Id represents an AM service or an FM service without RDS;`
+    1 0 : each Id represents an AM service or an FM service without RDS;
 
-    `1 1 : each ECC + Id represents a DRM Service Identifier (see ES 201 980 [18]) or an AMSS Service Identifier (see TS 102 386 [19]).`
+    1 1 : each ECC + Id represents a DRM Service Identifier (see ES 201 980 [18]) or an AMSS Service Identifier (see TS 102 386 [19]).
 
 The IdLQ shall not apply to the first entry in the Id list when OE = "0" and when the version number of the
 type 0 field is set to "0" (see the Id list definition below).
