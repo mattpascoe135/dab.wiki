@@ -1,37 +1,34 @@
-The FIC re-direction feature is used to signal which data features, coded in FIG types 0, 1 and 2, are carried in the Auxiliary Information Channel (AIC). The feature is encoded in Extension 31 of FIG type 0 (FIG 0/31). Figure 59 shows the structure of the FIC overflow signalling field which is part of the Type 0 field (see also figure 4). 
+The Extension 3 of FIG type 0 (FIG 0/3) gives additional information about the service component description in packet mode. Figure 26 shows the structure. 
 
 ![ext 3](https://i.imgur.com/GZFOCjn.png)
 
 The following definitions apply:
 
-###FIG type 0 flag field: 
-this 32-bit field shall indicate which of the 32 Extensions of FIG type 0 are carried in the AIC, as follows:
+###SCId (Service Component Identifier): see clause 6.3.1.
 
-    `bi  (i = 0, ... , 31);`
-    
-    `0: extension i is not carried in the AIC;`
+###Rfa: 
+this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined. 
 
-    `1: extension i is carried in the AIC.`
+###CAOrg flag: 
+this 1-bit flag shall indicate whether the Conditional Access Organization (CAOrg) field is present, or not, as follows:
+ 
+    `0: CAOrg field absent;`
 
-For the FIG type 0 flag field, b_0 to b_5, b_8, b_10, b_13, b_14, b_19, b_26, b_28 and b_31 shall be set to "0" because the corresponding information shall always be carried entirely in the FIC.
+    `1: CAOrg field present.`
 
-###FIG type 1 flag field: this 8-bit field shall indicate which of the 8 extensions of FIG type 1 are carried in the AIC, as follows:
+###DG flag: 
+this 1-bit flag shall indicate whether data groups are used to transport the service component as follows:
 
-    `bi  (i = 0, ... , 7);`
+    `0: data groups are used to transport the service component;`
 
-    `0: extension i is not carried in the AIC;`
+    `1: data groups are not used to transport the service component.`
 
-    `1: extension i is carried in the AIC.`
+###Rfu: 
+this 1-bit field shall be reserved for future use of the DSCTy field. The Rfu bit shall be set to zero for the currently specified definition of this field.
 
-###FIG type 2 flag field: 
-this 8-bit field shall indicate which of the 8 extensions of FIG type 2 are carried in the AIC, as follows:
+###DSCTy (Data Service Component Type): see clause 6.3.1.
 
-    `bi  (i = 0, ... , 7);`
+###SubChId (Sub-channel Identifier): see clause 6.3.1. 
 
-    `0: extension i is not carried in the AIC;`
-
-    `1: extension i is carried in the AIC.`
-
-When any flags in the FIG type 0 flag field (with the exception of flags b21 and b24) or in the FIG type 1 or FIG type 2 flag fields are set to "1" and the OE flag (see clause 5.2.2) is set to "1", the corresponding information may also be carried entirely in the AIC. When any of the flags b21 and b24 are set to "1", the corresponding information shall be carried in the FIC also but the data repetition rate may be reduced.
-
-When any of the remaining flags in the FIG type 0, the FIG type 1 or the FIG type 2 flag fields is set to "1" and the OE flag is set to "0", the corresponding information shall be carried in the FIC also, but the data repetition rate may be reduced. 
+###Packet address:
+ this 10-bit field shall define the address of the packet in which the service component is carried. CAOrg (Conditional Access Organization): this 16-bit field shall contain information about the applied Conditional Access Systems and mode (see TS 102 367 [15]). 
