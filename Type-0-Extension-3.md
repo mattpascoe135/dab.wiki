@@ -4,7 +4,8 @@ The Extension 3 of FIG type 0 (FIG 0/3) gives additional information about the s
 
 The following definitions apply:
 
-###SCId (Service Component Identifier): see clause 6.3.1.
+###SCId (Service Component Identifier): 
+see clause 6.3.1.
 
 ###Rfa: 
 this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined. 
@@ -26,9 +27,11 @@ this 1-bit flag shall indicate whether data groups are used to transport the ser
 ###Rfu: 
 this 1-bit field shall be reserved for future use of the DSCTy field. The Rfu bit shall be set to zero for the currently specified definition of this field.
 
-###DSCTy (Data Service Component Type): see clause 6.3.1.
+###DSCTy (Data Service Component Type): 
+see clause 6.3.1.
 
-###SubChId (Sub-channel Identifier): see clause 6.3.1. 
+###SubChId (Sub-channel Identifier): 
+see clause 6.3.1. 
 
 ###Packet address:
- this 10-bit field shall define the address of the packet in which the service component is carried. CAOrg (Conditional Access Organization): this 16-bit field shall contain information about the applied Conditional Access Systems and mode (see TS 102 367 [15]). 
+this 10-bit field shall define the address of the packet in which the service component is carried. CAOrg (Conditional Access Organization): this 16-bit field shall contain information about the applied Conditional Access Systems and mode (see TS 102 367 [15]). 
