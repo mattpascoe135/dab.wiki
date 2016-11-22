@@ -70,13 +70,11 @@ this 1-bit field flag shall indicate whether access control applies to the servi
 
     1: access control applies to the whole of the service component.
 
-    Every DAB receiver shall check the "CA flag". A non-CA capable DAB receiver shall not try to decode the service component if the "CA flag" is set to 1.
+Every DAB receiver shall check the "CA flag". A non-CA capable DAB receiver shall not try to decode the service component if the "CA flag" is set to 1.
 
-    * DSCTy (Data Service Component Type): this 6-bit field shall indicate the type of the data service
-component. The interpretation of this field shall be as defined in TS 101 756 [16], table 2.
+* DSCTy (Data Service Component Type): this 6-bit field shall indicate the type of the data service component. The interpretation of this field shall be as defined in TS 101 756 [16], table 2.
 
-    For the FIDC (TMId=10), only entries which have an associated FIG Type 5 coding description shall be
-permitted - see clause 8.2). 
+For the FIDC (TMId=10), only entries which have an associated FIG Type 5 coding description shall be permitted - see clause 8.2). 
 
 ###FIDCId (Fast Information Data Channel Identifier): 
 this 6-bit field shall identify the service component carried in the FIDC. It is organized as shown in figure 25 and the TCId and extension fields are described in clause 5.2.2.3. 
