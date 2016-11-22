@@ -46,4 +46,5 @@ this modulo-5 000 binary counter shall be arranged in two parts and is increment
 ###Occurrence change: 
 this 8-bit field shall indicate the value of the lower part of the CIF counter from which the new configuration applies.
 
+***
 NOTE: In any 96 ms period, the FIG 0/0 should be transmitted in a fixed time position. In transmission mode I, this should be the first FIB (of the three) associated with the first CIF (of the four) in the transmission frame (see clause 5.1). In transmission modes II and III, this should be the first FIB of every fourth transmission frame. In transmission mode IV, this should be the first FIB (of the three) associated with the first CIF (of the two) in every alternate transmission frame (see clause 5.1). 
