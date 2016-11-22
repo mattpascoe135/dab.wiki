@@ -44,7 +44,7 @@ this 6-bit field shall identify the sub-channel in which the service component i
 
 ###FIDCId (Fast Information Data Channel Identifier): this 6-bit flag shall identify the service component carried in the FIDC (see clause 6.3.1);
 
-***
+
 ##Long form:
 ###Rfa: 
 this 3-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined;
