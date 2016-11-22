@@ -19,7 +19,7 @@ national area.
 ###Change flag: 
 this 2-bit field shall be used to indicate whether there is to be a change in the sub-channel or service organization, or both, as follows:
 
-    `b15 - b14`
+    `b_15 - b_14`
 
     `0 0: no change, no occurrence change field present;`
 
