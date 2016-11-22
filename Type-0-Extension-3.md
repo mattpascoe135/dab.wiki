@@ -1,6 +1,6 @@
 The FIC re-direction feature is used to signal which data features, coded in FIG types 0, 1 and 2, are carried in the Auxiliary Information Channel (AIC). The feature is encoded in Extension 31 of FIG type 0 (FIG 0/31). Figure 59 shows the structure of the FIC overflow signalling field which is part of the Type 0 field (see also figure 4). 
 
-![ext 1](https://i.imgur.com/HlvaOoj.png)
+![ext 3](https://i.imgur.com/GZFOCjn.png)
 
 The following definitions apply:
 
