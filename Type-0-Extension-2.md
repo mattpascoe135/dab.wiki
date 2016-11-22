@@ -17,9 +17,9 @@ Service Identifier description:
 ###Local flag: 
 this 1-bit flag shall indicate whether the service is available over the whole, or only a partial area served by the ensemble, as follows:
 
-    `0: whole ensemble service area`
+    0: whole ensemble service area
 
-    `1: partial ensemble service area.`
+    1: partial ensemble service area.
 
 ###CAId (Conditional Access Identifier): 
 this 3-bit field shall identify the Access Control System (ACS) used for the service. The definition is given in TS 102 367 [15]. A non-CA capable DAB receiver shall not interpret this field. If no ACS is used for the service, CAId is set to zero.
@@ -32,26 +32,26 @@ this 4-bit field, coded as an unsigned binary number, shall indicate the number 
 ###TMId (Transport Mechanism Identifier): 
 this 2-bit field shall indicate the transport mechanism used, as follows:
 
-    `b15 - b14`
+    b15 - b14
 
-    `0 0: MSC - Stream mode - audio;`
+    0 0: MSC - Stream mode - audio;
 
-    `0 1: MSC - Stream mode - data;`
+    0 1: MSC - Stream mode - data;
 
-    `1 0: FIDC;`
+    1 0: FIDC;
 
-    `1 1: MSC - Packet mode - data.`
+    1 1: MSC - Packet mode - data.
 
 ###ASCTy (Audio Service Component Type): 
 this 6-bit field shall indicate the type of the audio service component. The following types are defined (the remaining types are reserved for future use):
 
-    `b13 - b8`
+    b13 - b8
 
-    `0 0 0 0 0 0: foreground sound (MPEG I or II (Layer II or reserved) coding);`
+    0 0 0 0 0 0: foreground sound (MPEG I or II (Layer II or reserved) coding);
 
-    `0 0 0 0 0 1: background sound (MPEG I or II (Layer II or reserved) coding);`
+    0 0 0 0 0 1: background sound (MPEG I or II (Layer II or reserved) coding);
 
-    `0 0 0 0 1 0: multi-channel audio extension (MPEG II (Layer II or reserved) coding).`
+    0 0 0 0 1 0: multi-channel audio extension (MPEG II (Layer II or reserved) coding).
 
 ###SubChId (Sub-channel Identifier): 
 this 6-bit field shall identify the sub-channel in which the service component is carried.
@@ -59,16 +59,16 @@ this 6-bit field shall identify the sub-channel in which the service component i
 ###P/S (Primary/Secondary): 
 this 1-bit flag shall indicate whether the service component is the primary one, as follows:
 
-    `0: not primary (secondary);`
+    0: not primary (secondary);
 
-    `1: primary.`
+    1: primary.
 
 ###CA flag: 
 this 1-bit field flag shall indicate whether access control applies to the service component, as follows:
 
-    `0: no access control or access control applies only to a part of the service component;`
+    0: no access control or access control applies only to a part of the service component;
 
-    `1: access control applies to the whole of the service component.`
+    1: access control applies to the whole of the service component.
 
     Every DAB receiver shall check the "CA flag". A non-CA capable DAB receiver shall not try to decode the service component if the "CA flag" is set to 1.
 
