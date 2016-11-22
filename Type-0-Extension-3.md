@@ -6,6 +6,7 @@ The following definitions apply:
 
 ###FIG type 0 flag field: 
 this 32-bit field shall indicate which of the 32 Extensions of FIG type 0 are carried in the AIC, as follows:
+
     `bi  (i = 0, ... , 31);`
     
     `0: extension i is not carried in the AIC;`
@@ -15,6 +16,7 @@ this 32-bit field shall indicate which of the 32 Extensions of FIG type 0 are ca
 For the FIG type 0 flag field, b_0 to b_5, b_8, b_10, b_13, b_14, b_19, b_26, b_28 and b_31 shall be set to "0" because the corresponding information shall always be carried entirely in the FIC.
 
 ###FIG type 1 flag field: this 8-bit field shall indicate which of the 8 extensions of FIG type 1 are carried in the AIC, as follows:
+
     `bi  (i = 0, ... , 7);`
 
     `0: extension i is not carried in the AIC;`
@@ -23,6 +25,7 @@ For the FIG type 0 flag field, b_0 to b_5, b_8, b_10, b_13, b_14, b_19, b_26, b_
 
 ###FIG type 2 flag field: 
 this 8-bit field shall indicate which of the 8 extensions of FIG type 2 are carried in the AIC, as follows:
+
     `bi  (i = 0, ... , 7);`
 
     `0: extension i is not carried in the AIC;`
