@@ -85,136 +85,162 @@ This 5-bit field, expressed as an unsigned binary number, identifies one of 32 i
 
 Link to info about [Extension 0](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-0)
 
-
+***
 ###Extension 1
 ![ext 1](https://i.imgur.com/HlvaOoj.png)
 
 Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-1)
 
+***
 ###Extension 2
 ![ext 2](https://i.imgur.com/ULXXuDp.png)
 
 Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-2)
 
+***
 ###Extension 3
 ![ext 3](https://i.imgur.com/GZFOCjn.png)
 
 Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-3)
 
+***
 ###Extension 4
 ![ext 4](https://i.imgur.com/tYSi1wL.png)
 
 Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-4)
 
+***
 ###Extension 5
 ![ext 5](https://i.imgur.com/3mf8XPG.png)
 
 Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-5)
 
+***
 ###Extension 6
 ![ext 6](https://i.imgur.com/wrhIRCs.png)
 
 Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-6)
 
+***
 ###Extension 7
 
 
+***
 ###Extension 8
 ![ext 8](https://i.imgur.com/8tIHko8.png)
 
 Link to info about [Extension 8](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-8)
 
 
+***
 ###Extension 9
 ![ext 9](https://i.imgur.com/AilbbnD.png)
 
 Link to info about [Extension 9](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-9)
 
 
+***
 ###Extension 10
 ![ext 10](https://i.imgur.com/nGJpYHA.png)
 
 Link to info about [Extension 10](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-10)
 
 
+***
 ###Extension 11
 ![ext 11](https://i.imgur.com/458MAa4.png)
 
 Link to info about [Extension 11](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-11)
 
 
+***
 ###Extension 12
 
 
+***
 ###Extension 13
 Check out the ETSI EN specification, it uses X-PAD data group information, look at page 88.
 
 
+***
 ###Extension 14
 ![ext 14](https://i.imgur.com/IJYrhqK.png)
 
 Link to info about [Extension 14](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-14)
 
+***
 ###Extension 15
 
+***
 ###Extension 16
 ![ext 16](https://i.imgur.com/yL6uV2U.png)
 
 Link to info about [Extension 16](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-16)
 
 
+***
 ###Extension 17
 ![ext 17](https://i.imgur.com/Mq6Boup.png)
 
 Link to info about [Extension 17](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-17)
 
 
+***
 ###Extension 18
 ![ext 18](https://i.imgur.com/HVhZysi.png)
 
 Link to info about [Extension 18](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-18)
 
 
+***
 ###Extension 19
 ![ext 19](https://i.imgur.com/S9ntWSs.png)
 
 Link to info about [Extension 19](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-19)
 
 
+***
 ###Extension 20
 
+***
 ###Extension 21
 ![ext 21](https://i.imgur.com/OURX0GF.png)
 
 Link to info about [Extension 21](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-21)
 
 
+***
 ###Extension 22
 ![ext 22](https://i.imgur.com/45KVddQ.png)
 
 Link to info about [Extension 22](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-22)
 
 
+***
 ###Extension 23
 
+***
 ###Extension 24
 ![ext 24](https://i.imgur.com/tuS8nSA.png)
 
 Link to info about [Extension 24](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-24)
 
 
+***
 ###Extension 25
 ![ext 25](https://i.imgur.com/9PJ0ueg.png)
 
 Link to info about [Extension 25](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-25)
 
 
+***
 ###Extension 26
 ![ext 26](https://i.imgur.com/oMOWrg5.png)
 
 Link to info about [Extension 26](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-26)
 
 
+***
 ###Extension 27
 ![ext 27](https://i.imgur.com/rvpcbkY.png)
 
@@ -222,17 +248,21 @@ Link to info about [Extension 27](https://github.com/mattpascoe135/dab/wiki/Type
 
 
 
+***
 ###Extension 28
 ![ext 28](https://i.imgur.com/7nKsssx.png)
 
 Link to info about [Extension 28](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-28)
 
 
+***
 ###Extension 29
 
+***
 ###Extension 30
 
 
+***
 ###Extension 31
 ![ext 31](https://i.imgur.com/qnPn8M2.png)
 
