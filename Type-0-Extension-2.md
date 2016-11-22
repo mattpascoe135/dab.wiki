@@ -27,6 +27,7 @@ this 3-bit field shall identify the Access Control System (ACS) used for the ser
 ###Number of service components: 
 this 4-bit field, coded as an unsigned binary number, shall indicate the number of service components (maximum 12 for 16-bit SIds and maximum 11 for 32-bit SIds), associated with the service. Each component shall be coded, according to the transport mechanism used.
 
+***
 ##Service component description:
 ###TMId (Transport Mechanism Identifier): 
 this 2-bit field shall indicate the transport mechanism used, as follows:
