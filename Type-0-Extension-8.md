@@ -52,5 +52,6 @@ this 3-bit field shall be reserved for future additions. The bits shall be set t
 ###SCId: 
 this 12-bit field shall identify the service component (see clause 6.3.1). 
 
+***
 ###Rfa: 
 this 8-bit field shall be reserved for future additions. The bits shall be set to zero until they are defined. 
