@@ -41,7 +41,7 @@ this 12-bit field represents a number which shall be common to all Services link
 
 For an international link, the LSN shall be structured according to EN 62106 [5].
 
-
+***
 ##Id list usage (P/D = "0"):
 ###Rfu: 
 this 1-bit field shall be reserved for future use of the Id list qualifier, the Shorthand, the Number of Ids and the Id list fields. The Rfu bit shall be set to zero for the currently specified definition of the associated fields.
@@ -70,8 +70,8 @@ this 1-bit flag shall indicate whether each of those programme service identifie
     `1: Ids in the Id list, having bits b11 to b8 in the range "4" to "F", represent up to twelve services.` 
 
 
+***
 ##Id list usage (P/D = "1"):
-
 ###Rfu: 
 this 4-bit field shall be reserved for future use of the Number of Ids and the Id list fields. The Rfu bits shall be set to zero for the currently specified definition of the associated fields.
 
@@ -79,6 +79,7 @@ this 4-bit field shall be reserved for future use of the Number of Ids and the I
 this 4-bit field. expressed as an unsigned binary number, shall specify the number of identifiers in the Id list (maximum 12 when P/D = 0 and ILS = 0, maximum 8 when P/D = 0 and ILS = 1 and maximum 6 when P/D = 1).
 
 
+***
 ##Id list (P/D = "0"):
 ###Id (Identifier of Service): 
 this 16-bit field shall identify the programme service, depending on the Id list qualifier field and the shorthand flag. When the Id list qualifier = "11", the Id field shall carry the two least significant bytes of the DRM or AMSS Service Identifier.
@@ -86,6 +87,8 @@ this 16-bit field shall identify the programme service, depending on the Id list
 ###ECC (Extended Country Code): 
 this 8-bit field, together with the Country Id part of the SId, shall identify the country to which the Service belongs (see clause 8.1.3). When the Id list qualifier = "11", the ECC shall carry the most significant byte of the DRM or AMSS Service Identifier.
 
+
+***
 ##Id list (P/D = "1"):
 ###SId (Service Identifier): 
 this 32-bit field shall identify the data service (see clause 6.3.1).
