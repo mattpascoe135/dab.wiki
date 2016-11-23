@@ -39,6 +39,6 @@ this 16-bit field shall contain the SId of the target service of the re-directio
 ###New PNum: 
 this 16-bit field shall specify a new time of emission or a time at which the programme will be continued. It shall be coded in the same way as PNum.
 
-     NOTE: Special codes are allowed when the date part of the PNum field signals date = "0". In this case, the hours and minutes part of the field shall contain a special code, as follows: 
+NOTE: Special codes are allowed when the date part of the PNum field signals date = "0". In this case, the hours and minutes part of the field shall contain a special code, as follows: 
 
 ![Table](https://i.imgur.com/AHEMa0m.png)
