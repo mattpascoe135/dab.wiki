@@ -1,4 +1,4 @@
-#Extension 0
+#Extension 0 - Basic sub-channel organization 
 The ensemble information contains SI and control mechanisms which are common to all services contained in the ensemble. It is specifically used to provide an alarm flag and CIF counter (24 ms increments) for use with the management of a multiplex re-configuration. Three different levels of multiplex re-configuration are distinguished:
 * a) change of sub-channel organization only (see clause 6.2); 
 * b) change of service organization only (see clause 6.3); 
