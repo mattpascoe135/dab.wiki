@@ -35,7 +35,8 @@ this field defines the geographical area in terms of the service area of all tra
 ###Rfu: 
 this 3-bit field shall be reserved for future use of the associated geographical area field excluding the first byte. The Rfu bit shall be set to "0" for the currently specified definition of this associated field;
 
-###Length of TII list: this 5-bit field, expressed as an unsigned binary number, shall represent the length in bytes (maximum 25) of the TII list field, excluding the byte in which this length parameter is carried.
+###Length of TII list: 
+this 5-bit field, expressed as an unsigned binary number, shall represent the length in bytes (maximum 25) of the TII list field, excluding the byte in which this length parameter is carried.
 
 The definitions below apply to one transmitter group sharing a main identifier:
 
@@ -55,20 +56,26 @@ this list shall contain a number of SubIds. Padding bits (0 to 7) shall be added
 
 ###SubId: this 5-bit field, expressed as an unsigned binary number, shall signal a Sub-identifier associated with a transmitter (see clause 8.1.9);
 
-###Padding: this field shall contain sufficient bits in the range 0 to 7 to make up the overall length of each SubId
+###Padding: 
+this field shall contain sufficient bits in the range 0 to 7 to make up the overall length of each SubId
 list field to an integral number of bytes. Padding bits shall be set to "0".
 
 ##Co-ordinates: 
 this field defines the geographical area in terms of a rectangle based on co-ordinates.
 
-###Latitude coarse: this 16-bit field, coded as a two's complement number, shall specify the coarse latitude of a corner of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the Latitude coarse field by (90° / 215). Southern latitudes shall be considered negative and northern latitudes positive;
+###Latitude coarse: 
+this 16-bit field, coded as a two's complement number, shall specify the coarse latitude of a corner of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the Latitude coarse field by (90° / 215). Southern latitudes shall be considered negative and northern latitudes positive;
 
-###Longitude coarse: this 16-bit field, coded as a two's complement number, shall specify the coarse longitude of a corner of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the Longitude coarse field by (180° / 215). West of Greenwich shall be considered negative and east of Greenwich positive;
+###Longitude coarse: 
+this 16-bit field, coded as a two's complement number, shall specify the coarse longitude of a corner of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the Longitude coarse field by (180° / 215). West of Greenwich shall be considered negative and east of Greenwich positive;
 
-###Extent of Latitude: this 12-bit field, coded as a unsigned binary number, shall specify the extent of latitude of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the extent of Latitude field by (90° / 215);
+###Extent of Latitude: 
+this 12-bit field, coded as a unsigned binary number, shall specify the extent of latitude of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the extent of Latitude field by (90° / 215);
 
-###Extent of Longitude: this 12-bit field, coded as a unsigned binary number, shall specify the extent of longitude of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the extent of Longitude field by (180° / 215).
+###Extent of Longitude: 
+this 12-bit field, coded as a unsigned binary number, shall specify the extent of longitude of the spherical rectangle that defines the area. It shall be calculated by multiplying the value of the extent of Longitude field by (180° / 215).
 
+***
 The database key comprises the OE and P/D flags (see clause 5.2.2.1) and the RegionId field.
 
 The Change Event Indication (CEI) is signalled by the Length of TII list field = 0. 
