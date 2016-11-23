@@ -4,4 +4,6 @@ convolutionally coded, with equal or unequal error protection (see clause 11.3 i
 one or more service components. The organization of the sub-channels and service components is called the
 multiplex configuration. 
 
+![Transmission Frame](https://i.imgur.com/yYoWqP6.png)
+
 [Time interleaving](google.com)
