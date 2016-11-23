@@ -95,31 +95,31 @@ Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-
 ###Extension 2
 ![ext 2](https://i.imgur.com/ULXXuDp.png)
 
-Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-2)
+Link to info about [Extension 2](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-2)
 
 ***
 ###Extension 3
 ![ext 3](https://i.imgur.com/GZFOCjn.png)
 
-Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-3)
+Link to info about [Extension 3](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-3)
 
 ***
 ###Extension 4
 ![ext 4](https://i.imgur.com/tYSi1wL.png)
 
-Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-4)
+Link to info about [Extension 4](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-4)
 
 ***
 ###Extension 5
 ![ext 5](https://i.imgur.com/3mf8XPG.png)
 
-Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-5)
+Link to info about [Extension 5](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-5)
 
 ***
 ###Extension 6
 ![ext 6](https://i.imgur.com/wrhIRCs.png)
 
-Link to info about [Extension 1](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-6)
+Link to info about [Extension 6](https://github.com/mattpascoe135/dab/wiki/Type-0-Extension-6)
 
 ***
 ###Extension 7
