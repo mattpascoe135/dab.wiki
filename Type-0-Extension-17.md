@@ -1,4 +1,4 @@
-#Extension 17
+#Extension 17 - Programme Type 
 The Programme Type (PTy) feature allows programme contents to be categorized according to their intended audience.
 
 The Programme Type feature is encoded in Extension 17 of FIG type 0 (FIG 0/17). It consists of at least one code from the international set of codes followed by an optional additional code. The Programme Type codes apply to all the audio components of the service. The language field allows the language of the primary service component to be signalled. In addition, one language can be signalled for the secondary service component(s). Figure 49 shows the structure of Programme Type field which is part of the Type 0 field (see also figure 4). 
