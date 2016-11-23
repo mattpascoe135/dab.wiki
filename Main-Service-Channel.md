@@ -46,3 +46,9 @@ The permissible protection profiles are specified as a function of the audio bit
 The resulting convolutional codeword for a given logical frame is denoted ![eq](https://i.imgur.com/UfjKv4y.png). 
 
 ![table](https://i.imgur.com/Xsmw1AQ.png)
+
+![table](https://i.imgur.com/HQ1zWRs.png)
+
+Table 32 gives the approximate value of the resulting average code rate as a function of the audio bit rate and the protection level P. In this table, the options denoted by X are not provided. 
+
+![table](https://i.imgur.com/YVfYSd5.png)
